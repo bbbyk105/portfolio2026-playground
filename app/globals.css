@@ -591,3 +591,12 @@ body{font-family:Arial,Helvetica,"Hiragino Sans","Hiragino Kaku Gothic ProN","No
   .hmWrite{top:calc(var(--hm-row) * 2 + 24px)}
   .hmStrip{height:22px;margin-top:-11px}
 }
+
+/* The tool privacy policy: plain reading, title left and text right. */
+.policy{padding:40px var(--gutter) 110px}
+.policy section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px 6vw;padding:38px 0;border-bottom:1px solid #ffffff18}
+.policy h2{margin:0;font-size:20px;line-height:1.5;font-weight:600;letter-spacing:0}
+.policy p{max-width:680px;margin:0;color:#aab3b1;font-size:16px;line-height:1.9}
+.policy p+p{margin-top:18px}
+.policy a{color:#70f4df;border-bottom:1px solid #70f4df55}
+@media(max-width:760px){.policy{padding-bottom:80px}.policy section{grid-template-columns:minmax(0,1fr);padding:30px 0}}
